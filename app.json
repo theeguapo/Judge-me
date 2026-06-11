@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "JudgeMe",
+    "slug": "judgeme",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "judgeme",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0D0F",
+    "splash": {
+      "backgroundColor": "#0D0D0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.judgeme.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "JudgeMe uses your microphone so you can speak your side of the case instead of typing it."
+      }
+    },
+    "android": {
+      "package": "com.judgeme.app",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-XXXXXXXX~XXXXXXXX",
+          "iosAppId": "ca-app-pub-XXXXXXXX~XXXXXXXX"
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "YOUR_SUPABASE_URL",
+      "supabaseAnonKey": "YOUR_SUPABASE_ANON_KEY",
+      "apiUrl": "https://your-backend.up.railway.app",
+      "revenueCatApiKeyIos": "YOUR_RC_IOS_KEY",
+      "revenueCatApiKeyAndroid": "YOUR_RC_ANDROID_KEY",
+      "admobBannerIdIos": "ca-app-pub-XXXXXXXX/XXXXXXXX",
+      "admobBannerIdAndroid": "ca-app-pub-XXXXXXXX/XXXXXXXX"
+    }
+  }
+}
